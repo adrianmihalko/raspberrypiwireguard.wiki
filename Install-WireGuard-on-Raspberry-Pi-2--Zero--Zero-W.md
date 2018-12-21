@@ -1,7 +1,8 @@
 Install WireGuard on Raspberry Pi 2/ Zero/ Zero W
 ---------------------------------
 
-This is not a step by step guide for absolute beginners. I'll show you the relevant parts of my config files.
+On these RPi's you need to compile manually. Why? The Raspberry Pi's CPU doesn't have some of the features of the armhf arch in Debian, if you download and install the armhf package, it will crash (Segmentation fault).
+
 
 **0, Install required packages for rpi-source**
 
