@@ -1,8 +1,6 @@
 Install WireGuard on Raspberry Pi 2/ Zero/ Zero W
 ---------------------------------
 
-![image](https://raw.githubusercontent.com/adrianmihalko/raspberrypiwireguard/master/rpiwireguard.png)
-
 This is not a step by step guide for absolute beginners. I'll show you the relevant parts of my config files.
 
 **0, Install required packages for rpi-source**
