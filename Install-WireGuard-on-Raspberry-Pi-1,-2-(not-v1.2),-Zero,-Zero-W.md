@@ -4,11 +4,18 @@ On these RPi's you need to compile manually. Why? The Raspberry Pi's CPU doesn't
 
 `sudo apt-get install raspberrypi-kernel-headers libmnl-dev libelf-dev build-essential git`
 
-**3, Clone WireGuard repository and compile it**
+**2, Clone WireGuard repository and compile it**
 
     git clone https://git.zx2c4.com/WireGuard
     cd WireGuard/src
     make
     sudo make install
+
+**If anytime you want to upgrade WireGuard, run:**
+
+`cd WireGuard/`
+`git pull`
+`make`
+`sudo make install`
 
 Done. 
