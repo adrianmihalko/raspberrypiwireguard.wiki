@@ -1,4 +1,8 @@
-Install Wireguard User Management script:
+**What is it?**
+
+Wireguard User Management Script is a simple WireGuard user management script using on VPN server. Client config file and qrcode are generated. Forked from [faicker](https://github.com/faicker/wg_config).
+
+Install Wireguard User Management Script:
 
 ```console
 pi@raspberrypi:~ $ sudo apt-get install git qrencode
