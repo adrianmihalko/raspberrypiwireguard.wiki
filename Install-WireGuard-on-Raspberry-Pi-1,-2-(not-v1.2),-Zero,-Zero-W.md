@@ -13,9 +13,9 @@ On these RPi's you need to compile manually. Why? The Raspberry Pi's CPU doesn't
 
 **If anytime you want to upgrade WireGuard, run:**
 
-`cd WireGuard/`
-`git pull`
-`make`
-`sudo make install`
+    cd WireGuard/
+    git pull
+    make
+    sudo make install
 
 Done. 
