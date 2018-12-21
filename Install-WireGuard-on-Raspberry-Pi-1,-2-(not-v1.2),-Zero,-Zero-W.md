@@ -7,19 +7,20 @@ On these RPi's you need to compile manually. Why? The Raspberry Pi's CPU doesn't
 **2, Clone WireGuard repository and compile it**
 
 ```console
-git clone https://git.zx2c4.com/WireGuard
-cd WireGuard/src
-make
-sudo make install
+pi@raspberrypi:~ $ git clone https://git.zx2c4.com/WireGuard
+pi@raspberrypi:~ $ cd WireGuard/src
+pi@raspberrypi:~/WireGuard/src $ make
+pi@raspberrypi:~/WireGuard/src $ sudo make install
 ```
 
 **If anytime you want to upgrade WireGuard, run:**
 
 ```console
-cd WireGuard/
-git pull
-make
-sudo make install
+pi@raspberrypi:~ $ cd WireGuard/
+pi@raspberrypi:~/WireGuard $ git pull
+pi@raspberrypi:~/WireGuard $ cd src/
+pi@raspberrypi:~/WireGuard/src $ make
+pi@raspberrypi:~/WireGuard/src $ sudo make install
 ```
 
 Done. 
