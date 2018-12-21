@@ -227,7 +227,7 @@ A: Yes, you need to forward one port, type: UDP. In example we used port 51820.
 
 A: Of course you can, there is no restriction, the configuration is the same. Virtual machine, physical machine, doesn’t matter.
 
-Resources:
+**Resources:**
 
 **WireGuard website:**
 https://www.wireguard.com
