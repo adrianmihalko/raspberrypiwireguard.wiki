@@ -1,9 +1,4 @@
-Install WireGuard on Raspberry Pi 2/ Zero/ Zero W
----------------------------------
-
 On these RPi's you need to compile manually. Why? The Raspberry Pi's CPU doesn't have some of the features of the armhf arch in Debian, if you download and install the armhf package, it will crash (Segmentation fault).
-
-
 
 **1, Install kernel headers, git and required components**
 
