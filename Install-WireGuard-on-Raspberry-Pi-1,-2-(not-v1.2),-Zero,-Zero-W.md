@@ -2,8 +2,9 @@ On these RPi's you need to compile manually. Why? The Raspberry Pi's CPU doesn't
 
 **1, Install kernel headers, git and required components**
 
-`sudo apt-get install raspberrypi-kernel-headers libmnl-dev libelf-dev build-essential git`
-
+```console
+pi@raspberrypi:~ $ sudo apt-get install raspberrypi-kernel-headers libmnl-dev libelf-dev build-essential git
+```
 **2, Clone WireGuard repository and compile it**
 
 ```console
