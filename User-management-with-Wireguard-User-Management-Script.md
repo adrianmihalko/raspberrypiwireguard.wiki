@@ -49,11 +49,11 @@ PrivateKey = $_PRIVATE_KEY
 
 [Peer]
 PublicKey = $_SERVER_PUBLIC_KEY
-AllowedIPs = 192.168.99.1/32, 192.168.1.1/24
+AllowedIPs = 192.168.99.1/32, 192.168.1.0/24
 Endpoint = $_SERVER_LISTEN
 ```
 
-192.168.1.1/24 is my remote LAN subnet, if you add here your own network subnet, you can access remote LAN devices from the client.
+192.168.1.0/24 is my remote LAN subnet, if you add here your own network subnet, you can access remote LAN devices from the client.
 
 Bring up WireGuard interface:
 
@@ -90,7 +90,7 @@ PrivateKey = gFSP5e8ta66tnwFOe1G4BDEikMkdfOiQ/OoYal2lv14=
 
 [Peer]
 PublicKey = 5lFoBBjeLcJWC9xqS/Kj9HVwd0tRUBX/EQWW2ZglbDs=
-AllowedIPs = 192.168.99.1/32, 192.168.1.1/24
+AllowedIPs = 192.168.99.1/32, 192.168.1.0/24
 Endpoint = your.publicdns.com:51820
 ```
 
@@ -141,7 +141,7 @@ PrivateKey = gFSP5e8ta66tnwFOe1G4BDEikMkdfOiQ/OoYal2lv14=
 
 [Peer]
 PublicKey = 5lFoBBjeLcJWC9xqS/Kj9HVwd0tRUBX/EQWW2ZglbDs=
-AllowedIPs = 192.168.99.1/32, 192.168.1.1/24
+AllowedIPs = 192.168.99.1/32, 192.168.1.0/24
 Endpoint = your.publicdns.com:51820
 ```
 
@@ -185,7 +185,7 @@ interface: utun3
 
 peer: Aj2HHAutB2U0O56jJBdkZ/xgb9pnmUPJ0IeiuACLLmI=
   endpoint: your.publicdns.com:51820
-  allowed ips: 192.168.99.1/32, 192.168.1.1/24
+  allowed ips: 192.168.99.1/32, 192.168.1.0/24
 madrian@MacBook-Pro:/Volumes$ ping 192.168.99.1
 PING 192.168.99.1 (192.168.99.1): 56 data bytes
 64 bytes from 192.168.99.1: icmp_seq=0 ttl=64 time=13.447 ms
