@@ -219,6 +219,8 @@ When you are adding a client on the server, it should show a scannable QR code r
   <img width="700" src="https://raw.githubusercontent.com/adrianmihalko/raspberrypiwireguard/master/qrcode.png">
 </p>
 
+Alternatively you can show user config anytime by calling `sudo ./user.sh -v username`.
+
 **Q&A:**
 
 **Q: No network problems if the lans are in the same dhcp range?**
