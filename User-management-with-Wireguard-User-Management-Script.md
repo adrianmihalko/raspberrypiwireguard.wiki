@@ -219,7 +219,7 @@ When you are adding a client on the server, it should show a scannable QR code r
   <img width="700" src="https://raw.githubusercontent.com/adrianmihalko/raspberrypiwireguard/master/qrcode.png">
 </p>
 
-Alternatively you can show user config anytime by calling `sudo ./user.sh -v username`.
+Alternatively you can show user config anytime by calling `sudo ./user.sh -v username`. Output will be showing two QR codes, one with **AllowedIPs** you set in client.conf.tpl and one with **AllowedIPs** set to **0.0.0.0/0** (send all traffic trough VPN).
 
 **Q&A:**
 
