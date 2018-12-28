@@ -119,6 +119,12 @@ To delete an user from the server:
 pi@raspberrypi:~/wg_config $ sudo ./user.sh -d madrian
 ```
 
+To view generated QR code for an user:
+
+```console
+pi@raspberrypi:~/wg_config $ sudo ./user.sh -v madrian
+```
+
 ### Setup clients
 
 You will need to install wireguard on clients as well.  Wireguard does not have separate apps for server and client, just differences in the configuration file. 
